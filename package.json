@@ -1,0 +1,14 @@
+{
+  "name": "neotrends-seo",
+  "version": "1.0.0",
+  "description": "Lightweight WordPress SEO suite with Gutenberg analysis, Google Discover Dual-Title, Schema.org JSON-LD, FAQ accordion, XML sitemaps, internal link injection, and local WebP optimization.",
+  "main": "build/index.js",
+  "scripts": {
+    "start": "wp-scripts start",
+    "build": "wp-scripts build"
+  },
+  "license": "GPL-2.0-or-later",
+  "devDependencies": {
+    "@wordpress/scripts": "^31.5.0"
+  }
+}
